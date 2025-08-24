@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav {
+            width: 90%;
+            height: 70px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .subnav {
+            width: 100%;
+            margin: auto;
+            display: flex;
+            padding: 10px;
+            align-items: center;
+            height: 30px;
+            position: fixed;
+            background-color: white;
+            border-bottom: 1px rgb(107, 106, 106);
+            border-color: rgb(1, 43, 43);
+        }
+
+        .mainflex {
+            width: 100%;
+            border-top: 1px;
+            display: flex;
+            padding-top: 70px;
+        }
+
+        .hover-img {
+            transition: transform 0.3s ease-out;
+            height: 30px;
+            margin-left: 10px;
+        }
+
+        .hover-img:hover {
+            transform: scale(1.1);
+        }
+
+        .scrollableAccounts {
+            width: 300px;
+            height: 150px;
+            overflow-y: hidden;
+        }
+
+        .leftpanel {
+            display: flex;
+        }
+
+        .scroleimg {
+            width: 25px;
+            height: 25px;
+        }
+
+        .mainAccount {
+            width: 500px;
+            margin-left: 50px;
+            border: 1px solid rgb(170, 171, 171);
+            border-radius: 5px;
+        }
+        .imgActions{
+            display: flex;
+            height: 25px;
+        }
+        .rightpanel{
+            width: 300px;
+            height: 600px;
+            margin-left: 50px;
+            border: 1px solid rgb(170, 171, 171) ;
+            border-radius: 5px;
+        }
+        .sgstAcc{
+            display: flex;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <!-- #region Nav Section -->
+    <nav>
+
+        <div class="subnav">
+            <div style="font-weight:bold ;font-size:20px ; margin-left: 10px;">
+                Instagram
+            </div>
+            <div style="font-weight:bold ;font-size:20px ; margin-left: 30%;">
+                <input style="border-radius:5px ; width: 200px; height: 25px;" type="text" placeholder="Search..">
+            </div>
+            <div style="display: flex; margin-left: 30%;">
+                <div>
+                    <img src="../img/home.png" class="hover-img">
+                </div>
+                <div>
+                    <img src="../img/chat.png" class="hover-img">
+                </div>
+                <div>
+                    <img src="../img/compass.png" class="hover-img">
+                </div>
+                <div>
+                    <img src="../img/user.png" class="hover-img">
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- #endregion -->
+    <section class="mainflex">
+        <div class="leftpanel">
+            <div class="scrollableAccounts">
+                <div class="scroleimg" style=" width: 400px;">
+                    <img src="../img/pro.png" style="width: 100px;height: 100px;">
+                    <img src="../img/pro.png" style="width: 100px;height: 100px;">
+                    <img src="../img/pro.png" style="width: 100px;height: 100px;">
+                </div>
+            </div>
+        </div>
+        <div class="centerpanel">
+            <div class="mainAccount">
+                <!-- #region profile pic with username -->
+                <div style="text-align: center; display: flex;">
+                    <div>
+                        <img src="../img/pro.png" style="width: 50px;height: 50px; border-radius: 50px;">
+                    </div>
+                    <div style="padding:15px;">
+                        Username
+                    </div>
+                </div>
+                <!-- #endregion -->
+                 <div>
+                    <img src="../img/profile.png" style = "width: 100%;height: 100%;">
+                 </div>
+                 <div class="imgActions">
+                    <div style="margin: 5px;">
+                        <img src="../img/heart.png" class="hover-img"style="width: 20px; height: 20px;">
+                        <img src="../img/comment.png" class="hover-img" style="width: 20px; height: 20px;">
+                        <img src="../img/share.png" class="hover-img" style="width: 20px; height: 20px;">
+                    </div>
+                 </div>
+                 <div style="margin-top: 8px;margin-left: 3px; font-weight: bold;">
+                    Username<span style="font-weight: normal; margin-left: 5px;font-size: 13px;">Sample Caption</span>
+                 </div>
+            </div>
+        </div>
+        <div class="rightpanel">
+            <div class="scrollableAccounts">
+                <div style="font-weight: bold; margin: 8px;"> Suggested for you
+                </div>
+                <div >
+                    <div style="display: flex; align-items: center;"> 
+                        <img src="../img/pro.png" style="width: 50px;height: 50px; border-radius: 50px;margin-left: 5px;">
+                        <div style="margin: 10px;">Account1</div>
+                    </div>
+                    <div style="display: flex; align-items: center;"> 
+                        <img src="../img/pro.png" style="width: 50px;height: 50px; border-radius: 50px;margin-left: 5px;">
+                        <div style="margin: 10px;">Account2</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
